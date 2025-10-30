@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light On/Off</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <section id="light">
+        <div class="container">
+            <button class="turn_on">Turn On</button>
+            <img class="img" src="https://www.w3schools.com/js/pic_bulboff.gif">
+            <button class="turn_off">Turn Off</button>  
+        </div>
+    </section>
+  <!-------------------------------------------------------------->    
+
+    <section id="toaster">
+        <button  class="success_btn">Show success message</button>
+        <div class="layout">
+            <div class="card">
+                <img style="width: 100px;" src="data:image/png;base64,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">
+                <h2>Good job!</h2>
+                <p> "You clicked the button!</p>
+                <button class="close_btn">Close</button>
+            </div>
+        </div>
+    </section>
+   
+    <script src="./app.js"></script>
+</body>
+</html>
